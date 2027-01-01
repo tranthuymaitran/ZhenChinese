@@ -1,0 +1,6 @@
+{
+  "name": "Zhen Chinese",
+  "description": "Nền tảng tra cứu, phân tích chữ Hán và ôn tập từ vựng tiếng Trung chuyên sâu",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
